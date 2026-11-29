@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software when referencing MEFlow."
+title: "MEFlow: Generative Multimodal Remote Sensing Image Classification Using Conditional Flows"
+type: software
+authors:
+  - family-names: Deng
+    given-names: Juan
+  - family-names: Wang
+    given-names: Yunlong
+  - family-names: Liu
+    given-names: Shujun
+version: 1.0.0
+date-released: 2026-11-29

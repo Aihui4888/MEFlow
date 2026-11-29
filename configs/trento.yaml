@@ -1,0 +1,66 @@
+experiment:
+  name: T51
+  description: Trento final MEFlow model
+  group: 5
+  variant: 1
+  seed: 42
+  device: cuda
+
+paths:
+  processed_data_path: data/trento_patch23.pt
+  output_dir: outputs/trento
+
+dataset:
+  name: Trento
+  num_classes: 6
+  patch_size: 23
+  center_pos: 11
+  optical_channels: 15
+  aux_channels: 1
+
+model:
+  in_channels: 7
+  num_classes: 6
+  optical_channels: 15
+  aux_channels: 1
+  time_emb_dim: 128
+  base_channels: 64
+  depth: 2
+
+mamba:
+  placement: input_and_condition
+  d_state: 16
+  d_conv: 4
+  expand: 2
+  share_weights: true
+  pscan: true
+  use_cuda: false
+
+projector:
+  enabled: true
+  in_channels: 15
+  out_channels: 6
+  learnable: false
+
+reflow:
+  x0_type: projected_optical
+  target_type: label
+  velocity_target: x1_minus_x0
+  ode:
+    solver: euler
+    steps: 1
+
+training:
+  batch_size: 64
+  epochs: 800
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  optimizer: AdamW
+  scheduler: cosine
+  grad_clip: 1.0
+  val_every: 20
+  monitor: val_oa
+
+evaluation:
+  batch_size: 256
+  metrics: [OA, AA, Kappa, CA]

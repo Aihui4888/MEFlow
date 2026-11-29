@@ -1,0 +1,17 @@
+Copyright (c) 2026 The MEFlow Authors. All rights reserved.
+
+Original MEFlow code is made available to authorized recipients solely to run
+and verify the reported experiments for non-commercial academic research and
+peer review. Configuration changes necessary to run those experiments are
+permitted. Other modification, redistribution, publication, sublicensing, or
+commercial use requires prior written permission from the copyright holders,
+except where otherwise permitted by applicable law.
+
+Please acknowledge and cite the original MEFlow work when reporting results.
+
+This notice does not restrict any rights granted under applicable third-party
+licenses. Third-party components and portions remain governed by their original
+licenses; see THIRD_PARTY_NOTICES.md and the licenses directory.
+
+The original code is provided as is, without warranty, to the extent permitted
+by applicable law.
