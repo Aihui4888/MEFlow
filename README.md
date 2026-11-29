@@ -1,6 +1,6 @@
 # MEFlow
 
-Research reproducibility edition v1.0.0 (2026-11-29). Private review copy.
+Research reproducibility edition v1.0.0 (2026-11-29).
 
 Authors: Juan Deng, Yunlong Wang, and Shujun Liu.
 
