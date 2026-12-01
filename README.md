@@ -4,8 +4,9 @@ Research reproducibility edition v1.0.0 (2026-11-29).
 
 Authors: Juan Deng, Yunlong Wang, and Shujun Liu.
 
-Full access to the repository will be provided to editors and reviewers upon
-request to facilitate independent verification and reproducibility.
+The source code in this repository is publicly accessible to facilitate
+independent verification and reproducibility. Please see the LICENSE for
+permitted uses; raw datasets and pretrained checkpoints are not included.
 
 Official research code for **Generative Multimodal Remote Sensing Image
 Classification Using Conditional Flows**.
